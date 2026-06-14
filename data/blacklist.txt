@@ -1,0 +1,22 @@
+# Known Phishing and Malicious Domains
+# Add suspicious domains here (one per line)
+phishing-example.com
+fake-bank-login.net
+malicious-site.org
+paypa1-secure.com
+arnazon-login.com
+microsoftt-support.net
+goog1e-verify.com
+app1e-id-verification.com
+secure-paypa1.net
+bank-of-america-verify.org
+fake-netflix-billing.com
+instagram-verify-account.net
+facebook-security-check.org
+twitter-account-suspended.com
+linkedln-premium.net
+amazon-prize-winner.org
+walmart-giftcard.net
+target-survey-reward.com
+apple-icloud-suspended.net
+gmail-account-suspended.org
